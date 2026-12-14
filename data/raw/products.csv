@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_price,unit_cost,supplier,launch_date
+1,Ultrabook Pro 14,Computers,1246.99,1028.63,IberiaDist Tech,2023-03-07
+2,WorkStation Laptop 16,Computers,634.99,496.53,IberiaDist Tech,2022-09-19
+3,AirBook Slim 13,Computers,665.99,548.76,IberiaDist Tech,2022-03-08
+4,Gaming Rig X15,Computers,1129.99,897.41,TechCore Europe,2022-06-14
+5,OfficeMate Desktop,Computers,1049.99,897.63,NovaCompute,2023-06-30
+6,MiniPC Core i7,Computers,1232.99,1025.4,IberiaDist Tech,2023-10-09
+7,CreatorBook 15 OLED,Computers,1250.99,1056.37,TechCore Europe,2022-07-01
+8,EduBook 14,Computers,688.99,554.88,IberiaDist Tech,2022-05-14
+9,ProTower Z9,Computers,843.99,700.82,TechCore Europe,2022-10-18
+10,FlexTab 2-in-1 13,Computers,666.99,548.23,IberiaDist Tech,2022-07-26
+11,NexaPhone 15 Pro,Smartphones,639.99,525.89,MobiGlobal,2022-02-05
+12,NexaPhone 15,Smartphones,927.99,764.35,MobiGlobal,2022-11-24
+13,NexaPhone Lite 5G,Smartphones,818.99,712.7,MobiGlobal,2022-10-21
+14,GalaxyEdge S24,Smartphones,894.99,745.94,EuroTel Supply,2022-04-12
+15,NovaFold Z,Smartphones,655.99,551.16,MobiGlobal,2022-03-31
+16,Pixelia 8 Pro,Smartphones,807.99,684.39,EuroTel Supply,2022-01-29
+17,RedmiNote Max,Smartphones,783.99,659.53,MobiGlobal,2022-10-18
+18,AetherPhone SE,Smartphones,342.99,291.35,NovaCompute,2022-04-11
+19,TabPro 11 WiFi,Smartphones,942.99,814.39,MobiGlobal,2022-11-09
+20,TabMini 8.5,Smartphones,534.99,446.0,EuroTel Supply,2022-07-04
+21,Studio ANC Headphones,Audio,187.99,131.47,SoundWave B2B,2023-07-26
+22,SportBuds Wireless,Audio,49.99,36.54,AudioDirect,2022-09-12
+23,SoundBar Cinema 2.1,Audio,79.99,55.18,IberiaDist Tech,2022-07-01
+24,PocketSpeaker Mini,Audio,140.99,98.96,AudioDirect,2022-09-07
+25,HiFi Over-Ear Pro,Audio,122.99,89.93,IberiaDist Tech,2022-05-04
+26,Podcast Mic USB-C,Audio,240.99,161.47,IberiaDist Tech,2022-10-06
+27,PartyBoom Bluetooth,Audio,212.99,142.34,SoundWave B2B,2022-09-26
+28,TrueBuds Lite,Audio,65.99,42.88,SoundWave B2B,2022-09-14
+29,Gaming Headset 7.1,Audio,110.99,75.7,IberiaDist Tech,2022-06-19
+30,SmartSpeaker Voice,Audio,208.99,139.62,AudioDirect,2022-04-23
+31,Mechanical Keyboard RGB,Accessories,55.99,29.62,Cable & Co,2022-10-04
+32,Ergonomic Wireless Mouse,Accessories,17.99,9.91,PeriTech,2022-08-30
+33,USB-C Hub 7-in-1,Accessories,22.99,12.36,IberiaDist Tech,2022-04-20
+34,GaN Fast Charger 65W,Accessories,55.99,31.99,PeriTech,2022-04-18
+35,Braided USB-C Cable 2m,Accessories,82.99,45.85,PeriTech,2022-01-24
+36,Laptop Stand Aluminum,Accessories,49.99,27.56,Cable & Co,2023-04-21
+37,4K Webcam Pro,Accessories,48.99,28.54,Cable & Co,2022-07-18
+38,27-inch Monitor Arm,Accessories,45.99,28.37,IberiaDist Tech,2023-01-20
+39,PowerBank 20000mAh,Accessories,24.99,13.56,IberiaDist Tech,2022-09-01
+40,Wireless Charging Pad,Accessories,34.99,18.46,IberiaDist Tech,2022-12-09
+41,15.6 Laptop Sleeve,Accessories,22.99,11.31,PeriTech,2022-03-28
+42,HDMI 2.1 Ultra Cable,Accessories,53.99,30.67,IberiaDist Tech,2023-10-18
+43,Indoor Security Cam 2K,Smart Home,145.99,99.96,EuroTel Supply,2022-08-15
+44,Smart WiFi Plug 4-Pack,Smart Home,130.99,89.91,DomoSmart EU,2022-07-14
+45,Robot Vacuum LiDAR,Smart Home,175.99,119.81,SoundWave B2B,2023-03-10
+46,Smart Thermostat Pro,Smart Home,292.99,202.36,DomoSmart EU,2022-06-21
+47,RGB Smart Bulb Kit,Smart Home,261.99,187.02,DomoSmart EU,2022-11-20
+48,Video Doorbell Wireless,Smart Home,255.99,192.95,DomoSmart EU,2024-08-05
+49,Air Quality Monitor,Smart Home,96.99,67.59,DomoSmart EU,2022-09-30
+50,Smart Lock Keypad,Smart Home,217.99,150.97,DomoSmart EU,2022-04-13

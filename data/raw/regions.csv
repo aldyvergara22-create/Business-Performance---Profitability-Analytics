@@ -1,0 +1,7 @@
+region_id,commercial_region,zone,demand_weight,target_factor
+1,Madrid,Centro,0.28,1.0
+2,Cataluña,Noreste,0.25,1.0
+3,Andalucía,Sur,0.17,1.05
+4,Comunidad Valenciana,Levante,0.13,0.98
+5,País Vasco,Norte,0.1,0.95
+6,Galicia,Noroeste,0.07,0.96

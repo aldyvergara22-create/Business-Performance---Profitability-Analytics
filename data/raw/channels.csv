@@ -1,0 +1,4 @@
+channel_id,channel_name,channel_type,demand_weight
+1,E-commerce,Online,0.48
+2,Physical Stores,Offline,0.34
+3,Marketplace,Third-Party,0.18
